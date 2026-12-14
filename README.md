@@ -8,6 +8,12 @@
   This repo does not contain SDK source code. It exists solely to give users a transparent,
   searchable place to file and follow issues.
 
+  ## Supported environments
+
+  - **Python:** 3.11 – 3.13
+  - **PyTorch:** 2.10.0 (via the `authentrics[torch]` extra)
+  - **TensorFlow:** `tensorflow-cpu` 2.18.1+ (<3.0.0), via the separate `authentrics-tensorflow` package
+
   ## Documentation
 
   - **User guide / API reference:** https://app.authentrics.ai/docs/
@@ -21,6 +27,7 @@
 
   - SDK version (`pip show authentrics` or equivalent)
   - Python version and OS
+  - Framework and version (PyTorch 2.10.0 / TensorFlow-CPU 2.18.x)
   - A minimal reproducible example, if possible
   - The full error message / traceback
 
@@ -36,4 +43,4 @@
 
   ## Support
 
-  For account, billing, or access questions, contact support@authentrics.ai.
+  For account, billing, or access questions, contact info@authentrics.ai.
